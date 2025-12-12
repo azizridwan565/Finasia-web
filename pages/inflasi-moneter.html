@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Inflasi & Kebijakan Moneter — Finasia</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none">FINASIA</a></div>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../index.html#ekonomi">Ekonomi</a>
+        <a href="../index.html#pasar">Pasar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:2rem;padding-bottom:4rem">
+    <div class="breadcrumb"><a href="../index.html">Beranda</a> › <span>Ekonomi</span> › <strong>Inflasi & Kebijakan Moneter</strong></div>
+
+    <section class="page-hero" style="margin-bottom:1rem;">
+      <h1>Data Inflasi & Kebijakan Moneter</h1>
+      <p class="lead">Ringkasan data inflasi terbaru, komponen yang mendorong perubahan harga, proyeksi, dan implikasi kebijakan Bank Indonesia.</p>
+    </section>
+
+    <section class="metrics-grid" aria-label="Metrik Inflasi" style="margin-bottom:1rem;">
+      <div class="metric-card">
+        <div class="metric-title">Inflasi Headline (YoY)</div>
+        <canvas class="sparkline" width="220" height="48" id="cpi-spark"></canvas>
+        <div class="metric-value" id="cpi-y">3.7%</div>
+        <div class="metric-delta muted" id="cpi-m">MoM: +0.2%</div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-title">Inflasi Inti (Core YoY)</div>
+        <div class="metric-value" id="core-y">2.9%</div>
+        <div class="metric-delta muted" id="core-m">MoM: +0.15%</div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-title">Inflasi Admin & Energi</div>
+        <div class="metric-value" id="admin-energy">1.1% (kontribusi)</div>
+        <div class="metric-note muted">Harga energi & barang diatur pemerintah</div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-title">Outlook BI</div>
+        <div class="metric-value" id="bi-view">Hati-hati / Stabil</div>
+        <div class="metric-note muted">Kebijakan: memantau inflasi inti dan tekanan rupiah</div>
+      </div>
+    </section>
+
+    <section style="margin-bottom:1rem;">
+      <h3>Komponen Penggerak Inflasi (terbaru)</h3>
+      <table class="movers-table" style="width:100%;border-collapse:collapse;">
+        <thead><tr><th style="text-align:left;padding:.5rem;">Komponen</th><th style="text-align:right;padding:.5rem;">Kontribusi (ppt)</th><th style="text-align:right;padding:.5rem;">Perubahan MoM</th></tr></thead>
+        <tbody>
+          <tr><td style="padding:.4rem;">Makanan Segar</td><td style="padding:.4rem;text-align:right">0.9</td><td style="padding:.4rem;text-align:right;color:#d0322f">+0.6%</td></tr>
+          <tr><td style="padding:.4rem;">Energi & Bahan Bakar</td><td style="padding:.4rem;text-align:right">0.6</td><td style="padding:.4rem;text-align:right;color:#0a8f3d">-0.4%</td></tr>
+          <tr><td style="padding:.4rem;">Transportasi</td><td style="padding:.4rem;text-align:right">0.3</td><td style="padding:.4rem;text-align:right;color:#d0322f">+0.2%</td></tr>
+          <tr><td style="padding:.4rem;">Perumahan & Utilitas</td><td style="padding:.4rem;text-align:right">0.2</td><td style="padding:.4rem;text-align:right;color:#0a8f3d">+0.1%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section style="margin-bottom:1rem;">
+      <h3>Proyeksi & Implikasi</h3>
+      <p>Tim ekonom Finasia memperkirakan inflasi YoY akhir tahun berkisar 3.5–4.2% bergantung pada perkembangan harga pangan dan energi global. Jika inflasi inti mulai naik konsisten di atas 3.5% maka BI berpotensi menahan atau mengetatkan kebijakan untuk menahan tekanan harga dan stabilkan rupiah.</p>
+
+      <h4>Rekomendasi untuk investor</h4>
+      <ul>
+        <li>Jangka pendek: waspadai saham yang sensitif terhadap input harga (consumer staples & food producers).</li>
+        <li>Inflasi naik: pertimbangkan aset riil (emiten komoditas, property dengan pricing power) dan obligasi indeksasi inflasi jika tersedia.</li>
+        <li>Jika inflasi stabil rendah: saham siklikal dan bank bisa menguat karena margin ruang bunga.</li>
+      </ul>
+    </section>
+
+    <section style="margin-bottom:1rem;">
+      <h3>Forecast Q (ringkas)</h3>
+      <table class="movers-table" style="width:100%;border-collapse:collapse;">
+        <thead><tr><th style="text-align:left;padding:.5rem;">Periode</th><th style="text-align:right;padding:.5rem;">Inflasi YoY (estimasi)</th><th style="text-align:right;padding:.5rem;">Catatan</th></tr></thead>
+        <tbody>
+          <tr><td style="padding:.4rem;">Q3 2025</td><td style="padding:.4rem;text-align:right">3.6%</td><td style="padding:.4rem;text-align:right">Musiman, pasokan pangan</td></tr>
+          <tr><td style="padding:.4rem;">Q4 2025</td><td style="padding:.4rem;text-align:right">3.9%</td><td style="padding:.4rem;text-align:right">Energi & permintaan domestik</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="related-articles">
+      <h3>Artikel & Sumber</h3>
+      <ul>
+        <li><a href="../index.html#berita-terkini">Bank Indonesia: kebijakan moneter terbaru</a></li>
+        <li><a href="https://www.bi.go.id" target="_blank" rel="noopener">Sumber data: Bank Indonesia (bi.go.id)</a></li>
+        <li><a href="https://www.bps.go.id" target="_blank" rel="noopener">Sumber data: Badan Pusat Statistik (bps.go.id)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer container">© 2025 Finasia Media</footer>
+
+  <script>
+    // sederhana: buat sparkline CPI menggunakan data simulasi singkat
+    (function(){
+      const canvas = document.getElementById('cpi-spark');
+      if (!canvas || !canvas.getContext) return;
+      const ctx = canvas.getContext('2d');
+      const data = [2.4,2.6,2.8,3.0,3.1,3.2,3.3,3.4,3.5,3.7]; // contoh history YoY
+      const w = canvas.width, h = canvas.height;
+      const min = Math.min(...data), max = Math.max(...data), range = Math.max(0.0001, max-min);
+      ctx.clearRect(0,0,w,h);
+      // shadow line
+      ctx.beginPath();
+      data.forEach((v,i) => {
+        const x = (i/(data.length-1))*w;
+        const y = h - ((v-min)/range)*h;
+        if (i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+      });
+      ctx.strokeStyle = 'rgba(6,32,62,0.08)'; ctx.lineWidth=2; ctx.stroke();
+      // main line colored by last trend
+      ctx.beginPath();
+      data.forEach((v,i) => {
+        const x = (i/(data.length-1))*w;
+        const y = h - ((v-min)/range)*h;
+        if (i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+      });
+      const color = data[data.length-1] >= data[data.length-2] ? '#0a8f3d' : '#d0322f';
+      ctx.strokeStyle = color; ctx.lineWidth=2.4; ctx.stroke();
+      // last dot
+      ctx.fillStyle = color; ctx.beginPath();
+      const lx = w-2; const ly = h - ((data[data.length-1]-min)/range)*h;
+      ctx.arc(lx, ly, 3, 0, Math.PI*2); ctx.fill();
+    })();
+  </script>
+</body>
+</html>

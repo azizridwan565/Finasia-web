@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>IHSG & Sektor Unggulan — Finasia</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none">FINASIA</a></div>
+      <nav id="main-nav" class="nav" aria-label="Main navigation">
+        <a href="../index.html#pasar">Pasar</a>
+        <a href="../index.html#ekonomi">Ekonomi</a>
+        <a href="../index.html#perusahaan">Perusahaan</a>
+        <a href="../index.html#teknologi">Teknologi</a>
+        <a href="../index.html#komoditas">Komoditas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="page-ihsg" class="container" style="padding-top:2rem;padding-bottom:4rem">
+    <div class="breadcrumb"><a href="../index.html">Beranda</a> › <span>Pasar</span> › <strong>IHSG & Sektor Unggulan</strong></div>
+
+    <section class="page-hero">
+      <h1>IHSG & Sektor Unggulan</h1>
+      <p class="lead">Analisis harian: pergerakan indeks, sektor berpengaruh, top movers dan rekomendasi trading.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#">Langganan Notifikasi</a>
+        <a class="btn" href="../index.html#berita-terkini">Lihat Berita Terkini</a>
+      </div>
+    </section>
+
+    <section class="metrics-grid" aria-label="Metrik IHSG">
+      <div class="metric-card">
+        <div class="metric-title">IHSG</div>
+        <canvas class="sparkline" width="220" height="48" data-target="ihsg-spark"></canvas>
+        <div class="metric-value" id="ihsg-value">7.028</div>
+        <div class="metric-delta" id="ihsg-delta">+0.3%</div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-title">Sektor Unggulan</div>
+        <div class="sector-list" id="sector-list">
+          <div class="sector-item"><span>Perbankan</span><span>23%</span></div>
+          <div class="sector-item"><span>Konsumer</span><span>18%</span></div>
+          <div class="sector-item"><span>Energi</span><span>12%</span></div>
+          <div class="sector-item"><span>Industri</span><span>9%</span></div>
+        </div>
+        <div class="metric-note muted">Tingkat pengaruh sektor pada IHSG (weighted)</div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-title">Aktivitas Perdagangan</div>
+        <div class="small-metrics">
+          <div><strong id="vol">112.4</strong><div class="muted">Volume (miliar)</div></div>
+          <div><strong id="turn">7.64</strong><div class="muted">Turnover (Rp T)</div></div>
+        </div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-title">Sentimen</div>
+        <div id="sentiment" class="sentiment neutral">Netral</div>
+        <div class="metric-note muted">Sumber: analisis harga & volume</div>
+      </div>
+    </section>
+
+    <section class="movers-section">
+      <h3>Top Gainers & Losers</h3>
+      <div class="movers-grid">
+        <div class="movers">
+          <h4>Top Gainers</h4>
+          <table class="movers-table" id="gainers-table">
+            <thead><tr><th>Nama</th><th>Harga</th><th>Change</th></tr></thead>
+            <tbody>
+              <tr><td>BBCA Tbk (Bank Central Asia)</td><td>3.200</td><td class="up">+8.2%</td></tr>
+              <tr><td>BMRI Tbk (Bank Mandiri)</td><td>1.200</td><td class="up">+6.1%</td></tr>
+              <tr><td>TLKM Tbk (Telkom Indonesia)</td><td>540</td><td class="up">+5.3%</td></tr>
+              <tr><td>BBRI Tbk (Bank Rakyat Indonesia)</td><td>410</td><td class="up">+4.9%</td></tr>
+              <tr><td>UNVR Tbk (Unilever Indonesia)</td><td>290</td><td class="up">+4.1%</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="movers">
+          <h4>Top Losers</h4>
+          <table class="movers-table" id="losers-table">
+            <thead><tr><th>Nama</th><th>Harga</th><th>Change</th></tr></thead>
+            <tbody>
+              <tr><td>ANTM Tbk (Aneka Tambang)</td><td>4.200</td><td class="down">-7.4%</td></tr>
+              <tr><td>ADRO Tbk (Adaro Energy)</td><td>2.100</td><td class="down">-5.6%</td></tr>
+              <tr><td>GOTO Tbk (GoTo)</td><td>150</td><td class="down">-4.2%</td></tr>
+              <tr><td>ITMG Tbk (Indo Tambangraya)</td><td>85</td><td class="down">-3.8%</td></tr>
+              <tr><td>SMGR Tbk (Semen Indonesia)</td><td>60</td><td class="down">-3.2%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="analysis">
+      <h3>Analisis Singkat</h3>
+      <p>IHSG dipengaruhi oleh rilis laba kuartal dan data makro global. Sektor perbankan dan konsumer memimpin karena laporan pendapatan kuat dan peningkatan belanja domestik. Hati‑hati pada saham berkapitalisasi kecil yang memiliki volatilitas tinggi.</p>
+
+      <h4>Rekomendasi</h4>
+      <ul>
+        <li>Trading jangka pendek: fokus pada saham berlikuiditas tinggi, gunakan stop-loss 3–5%.</li>
+        <li>Investasi jangka menengah: pilih saham sektor defensif jika outlook global memburuk.</li>
+        <li>Perhatian pada katalis: rilis data inflasi dan kebijakan BI.</li>
+      </ul>
+    </section>
+
+    <section class="related-articles">
+      <h3>Artikel Terkait</h3>
+      <ul>
+        <li><a href="../index.html#berita-terkini">IHSG menguat jelang data inflasi</a></li>
+        <li><a href="../index.html#berita-terkini">Sektor perbankan catatkan aliran modal</a></li>
+        <li><a href="../index.html#berita-terkini">Saham konsumer: peluang divestasi?</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer container">© 2025 Finasia Media</footer>
+
+  <script src="../script.js" defer></script>
+  <script>
+    // fallback small initializer in case external script runs later or is missing
+    (function(){
+      const ihsgValue = document.getElementById('ihsg-value');
+      if (ihsgValue && ihsgValue.textContent.trim() === '') ihsgValue.textContent = '7.028';
+      document.querySelectorAll('.movers-table tbody tr').forEach(row=>{
+        row.setAttribute('tabindex','0');
+        row.addEventListener('keypress', e => { if(e.key === 'Enter') window.alert('Buka detail saham: ' + row.cells[0].textContent); });
+        row.addEventListener('click', () => window.alert('Buka detail saham: ' + row.cells[0].textContent));
+      });
+    })();
+  </script>
+</body>
+</html>

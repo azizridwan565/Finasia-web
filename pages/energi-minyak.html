@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Energi & Minyak — Finasia</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="logo"><a href="../index.html">FINASIA</a></div>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../index.html#pasar">Pasar</a>
+        <a href="../index.html#komoditas">Komoditas</a>
+        <a href="../index.html#ekonomi">Ekonomi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="page-energy" class="container" style="padding:2rem 1rem 4rem;">
+    <div class="breadcrumb"><a href="../index.html">Beranda</a> › <span>Komoditas</span> › <strong>Energi & Minyak</strong></div>
+
+    <section class="page-hero energy-hero">
+      <h1>Energi & Minyak</h1>
+      <p class="lead">Harga Brent & WTI, inventori AS, rig count, top movers saham energi, dan berita geopolitik yang memengaruhi pasokan.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#">Langganan Harga</a>
+        <a class="btn" href="../index.html#komoditas">Kembali</a>
+      </div>
+    </section>
+
+    <section class="metrics-grid energy-metrics" aria-label="Metrik Energi">
+      <div class="metric-card">
+        <div class="metric-title">Brent Crude</div>
+        <canvas class="sparkline" width="260" height="48" data-target="brent-spark"></canvas>
+        <div class="metric-value" id="brent-value">- USD/bbl</div>
+        <div class="metric-delta" id="brent-delta">-</div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-title">WTI</div>
+        <canvas class="sparkline" width="260" height="48" data-target="wti-spark"></canvas>
+        <div class="metric-value" id="wti-value">- USD/bbl</div>
+        <div class="metric-delta" id="wti-delta">-</div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-title">Inventori AS (weekly)</div>
+        <div class="metric-value" id="inventory-value">- kb</div>
+        <div class="metric-note muted">Perubahan mingguan stok minyak mentah (EIA)</div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-title">Rig Count (AS)</div>
+        <div class="metric-value" id="rig-value">- rigs</div>
+        <div class="metric-note muted">Aktivitas pengeboran</div>
+      </div>
+    </section>
+
+    <section class="movers-section">
+      <h3>Top Energi Movers (Saham)</h3>
+      <div class="movers-grid">
+        <div class="movers">
+          <h4>Top Gainers</h4>
+          <table class="movers-table" id="energy-gainers">
+            <thead><tr><th>Nama</th><th>Harga</th><th>Change</th></tr></thead>
+            <tbody>
+              <tr><td>ADRO Tbk (Adaro Energy)</td><td id="adro-price">2,350</td><td class="up" id="adro-change">+3.8%</td></tr>
+              <tr><td>ITMG Tbk (Indo Tambangraya)</td><td id="itmg-price">12,400</td><td class="up" id="itmg-change">+2.6%</td></tr>
+              <tr><td>MEDC Tbk (Medco Energi)</td><td id="medc-price">1,030</td><td class="up" id="medc-change">+4.2%</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="movers">
+          <h4>Top Losers</h4>
+          <table class="movers-table" id="energy-losers">
+            <thead><tr><th>Nama</th><th>Harga</th><th>Change</th></tr></thead>
+            <tbody>
+              <tr><td>ANTM Tbk (Aneka Tambang)</td><td id="antm-price">2,100</td><td class="down" id="antm-change">-4.5%</td></tr>
+              <tr><td>TOBA Tbk (Toba Bara)</td><td id="toba-price">680</td><td class="down" id="toba-change">-3.1%</td></tr>
+              <tr><td>PGAS Tbk (Perusahaan Gas)</td><td id="pgas-price">1,050</td><td class="down" id="pgas-change">-2.8%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="analysis">
+      <h3>Analisis & Risiko</h3>
+      <p>Harga minyak bergerak mengikuti keputusan OPEC+, data stok AS, dan perkembangan geopolitik. Perhatikan also seasonal demand di Asia dan perkembangan permintaan bahan bakar.</p>
+      <h4>Poin Pantauan</h4>
+      <ul>
+        <li>Rapat OPEC+ dan potensi perubahan kuota produksi.</li>
+        <li>Data stok mingguan AS (EIA) — penurunan stok mendukung kenaikan harga.</li>
+        <li>Risiko logistik dan gangguan pasokan dari wilayah kunci.</li>
+      </ul>
+    </section>
+
+    <section class="related-articles">
+      <h3>Berita Terkini</h3>
+      <ul>
+        <li><a href="../index.html#berita-terkini">OPEC+ pertimbangkan pemangkasan produksi</a></li>
+        <li><a href="../index.html#berita-terkini">Stok minyak AS turun tajam — harga Brent menguat</a></li>
+        <li><a href="../index.html#berita-terkini">Permintaan energi di Asia meningkat</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer container">© 2025 Finasia Media</footer>
+
+  <script src="../script.js" defer></script>
+</body>
+</html>

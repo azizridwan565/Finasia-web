@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pasar Obligasi — Finasia</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    /* ringkas styling tambahan untuk halaman obligasi */
+    #page-bonds .metrics-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1rem; margin:1rem 0; }
+    .bond-card { background:linear-gradient(180deg,#fff,#fbfdff); padding:1rem; border-radius:10px; border:1px solid rgba(11,33,64,0.04); }
+    .bond-title{ font-weight:700; color:#0b2140; margin-bottom:.5rem; }
+    .yield-value{ font-size:1.25rem; font-weight:800; color:#0a7bd6; }
+    .muted{ color:#6e7a85; }
+    .table-compact td, .table-compact th{ padding:.45rem .6rem; border-top:1px solid rgba(11,33,64,0.04); text-align:left; }
+    .btn-small{ display:inline-block;padding:.4rem .6rem;border-radius:8px;background:#fff;border:1px solid rgba(11,33,64,0.06);text-decoration:none;color:inherit; }
+    @media(max-width:900px){ #page-bonds .metrics-grid{ grid-template-columns:repeat(2,1fr);} }
+    @media(max-width:600px){ #page-bonds .metrics-grid{ grid-template-columns:1fr;} }
+  </style>
+</head>
+<body>
+<header class="navbar">
+  <div class="container navbar-inner">
+    <div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none">FINASIA</a></div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="../index.html#pasar">Pasar</a>
+      <a href="../index.html#komoditas">Komoditas</a>
+      <a href="../index.html#perusahaan">Perusahaan</a>
+    </nav>
+  </div>
+</header>
+
+<main id="page-bonds" class="container" style="padding-top:2rem;padding-bottom:4rem">
+  <div class="breadcrumb"><a href="../index.html">Beranda</a> › <span>Pasar</span> › <strong>Obligasi</strong></div>
+
+  <h1>Pasar Obligasi</h1>
+  <p class="muted">Yield, auction calendar, likuiditas pasar sekunder, arus investor asing, dan peluang penerbitan korporasi.</p>
+
+  <section class="metrics-grid" aria-label="Metrik Obligasi">
+    <div class="bond-card">
+      <div class="bond-title">Yield 1Y</div>
+      <div class="yield-value" id="y1">5.12%</div>
+      <div class="muted">Perubahan harian: -0.02 ppt</div>
+    </div>
+
+    <div class="bond-card">
+      <div class="bond-title">Yield 5Y</div>
+      <div class="yield-value" id="y5">5.85%</div>
+      <div class="muted">Kurva: menurun tipis</div>
+    </div>
+
+    <div class="bond-card">
+      <div class="bond-title">Yield 10Y</div>
+      <div class="yield-value" id="y10">6.52%</div>
+      <div class="muted">Referensi pasar pemerintah</div>
+    </div>
+
+    <div class="bond-card">
+      <div class="bond-title">Yield 20Y</div>
+      <div class="yield-value" id="y20">6.95%</div>
+      <div class="muted">Premium durasi jangka panjang</div>
+    </div>
+  </section>
+
+  <section style="margin-top:1rem">
+    <h3>Ringkasan Pasar</h3>
+    <p>Yield obligasi 10 tahun bergerak stabil; investor asing menunjukkan aliran masuk moderat setelah kebijakan fiskal terbaru. Perhatikan aksi korporasi yang menawarkan obligasi baru.</p>
+  </section>
+
+  <section style="margin-top:1rem">
+    <h3>Metrik Penting</h3>
+    <ul>
+      <li>Yield 10Y: 6.52%</li>
+      <li>Permintaan auction terakhir: oversubscribe 1.7x</li>
+      <li>Likuiditas pasar sekunder: stabil</li>
+    </ul>
+  </section>
+  <section style="margin-top:1rem"><h3>Artikel Terkait</h3><ul><li><a href="../index.html">Imbal hasil dan dampaknya pada ekuitas</a></li></ul></section>
+</main>
+<footer class="footer container">© 2025 Finasia Media</footer>
+</body>
+</html>

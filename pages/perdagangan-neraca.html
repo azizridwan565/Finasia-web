@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Perdagangan & Neraca — Finasia</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .metrics-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:1rem; margin:1rem 0; }
+    .metric-card{ background:linear-gradient(180deg,#fff,#fbfdff); padding:1rem; border-radius:10px; border:1px solid rgba(11,33,64,0.04); }
+    .metric-title{ font-weight:700; color:#0b2140; margin-bottom:.4rem; }
+    .metric-value{ font-size:1.2rem; font-weight:800; color:#0a7bd6; }
+    .muted{ color:#6e7a85; }
+    .table-compact td, .table-compact th{ padding:.45rem .6rem; border-top:1px solid rgba(11,33,64,0.04); }
+    @media(max-width:900px){ .metrics-grid{ grid-template-columns:repeat(2,1fr);} }
+    @media(max-width:600px){ .metrics-grid{ grid-template-columns:1fr;} }
+    .btn-small{ display:inline-block;padding:.4rem .6rem;border-radius:8px;background:#fff;border:1px solid rgba(11,33,64,0.06);text-decoration:none;color:inherit; }
+  </style>
+</head>
+<body>
+<header class="navbar">
+  <div class="container navbar-inner">
+    <div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none">FINASIA</a></div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="../index.html#ekonomi">Ekonomi</a>
+      <a href="../index.html#komoditas">Komoditas</a>
+      <a href="../index.html#perusahaan">Perusahaan</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container" style="padding-top:2rem;padding-bottom:4rem">
+  <div class="breadcrumb"><a href="../index.html">Beranda</a> › <span>Ekonomi</span> › <strong>Perdagangan & Neraca</strong></div>
+
+  <h1>Perdagangan & Neraca</h1>
+  <p class="muted">Update neraca perdagangan, driver ekspor–impor, dan implikasi terhadap pertumbuhan & kurs.</p>
+
+  <section class="metrics-grid" aria-label="Metrik Neraca">
+    <div class="metric-card">
+      <div class="metric-title">Neraca Perdagangan (bulan)</div>
+      <div class="metric-value" id="trade-balance">+ USD 1.2 miliar</div>
+      <div class="muted">Surplus/defisit dibanding bulan sebelumnya</div>
+    </div>
+
+    <div class="metric-card">
+      <div class="metric-title">Ekspor (YoY)</div>
+      <div class="metric-value" id="exports">+6.4%</div>
+      <div class="muted">Didukung komoditas & manufaktur</div>
+    </div>
+
+    <div class="metric-card">
+      <div class="metric-title">Impor (YoY)</div>
+      <div class="metric-value" id="imports">+9.1%</div>
+      <div class="muted">Modal & bahan baku meningkat</div>
+    </div>
+
+    <div class="metric-card">
+      <div class="metric-title">Saldo Jasa & Pendapatan</div>
+      <div class="metric-value" id="services">- USD 0.4 miliar</div>
+      <div class="muted">Transport & pariwisata</div>
+    </div>
+  </section>
+
+  <section style="margin-top:1rem;">
+    <h3>Ringkasan Singkat</h3>
+    <p>Ekspor Indonesia masih didorong oleh permintaan komoditas (batubara, minyak sawit, mineral) dan pemulihan manufaktur di sejumlah mitra dagang. Impor tumbuh karena kenaikan belanja modal korporasi dan naiknya harga energi input. Hasil: neraca perdagangan menunjukkan surplus yang membantu mendukung cadangan devisa dan stabilitas kurs jangka pendek.</p>
+  </section>
+
+  <section style="margin-top:1rem;">
+    <h3>Kontributor Ekspor & Impor (teratas)</h3>
+    <table class="table-compact" style="width:100%;border-collapse:collapse;">
+      <thead><tr><th style="text-align:left">Komoditas / Kelompok</th><th style="text-align:right">Ekspor (%)</th><th style="text-align:right">Impor (%)</th></tr></thead>
+      <tbody>
+        <tr><td>Mineral & Batubara</td><td style="text-align:right">28%</td><td style="text-align:right">2%</td></tr>
+        <tr><td>Kelapa Sawit & Produk</td><td style="text-align:right">15%</td><td style="text-align:right">1%</td></tr>
+        <tr><td>Manufaktur (elektronik, tekstil)</td><td style="text-align:right">22%</td><td style="text-align:right">30%</td></tr>
+        <tr><td>Mesin & Peralatan</td><td style="text-align:right">6%</td><td style="text-align:right">25%</td></tr>
+      </tbody>
+    </table>
+    <p class="muted" style="margin-top:.4rem">Angka presentase bersifat ilustratif — sesuaikan dengan data resmi (BPS / BI) saat publikasi.</p>
+  </section>
+
+  <section style="margin-top:1rem;">
+    <h3>Berita & Sumber Terkini</h3>
+    <ul>
+      <li><a href="https://www.bps.go.id" target="_blank" rel="noopener">BPS — Rilis Neraca Perdagangan & Statistik Ekspor-Impor (cek rilisan terbaru)</a></li>
+      <li><a href="https://www.bi.go.id" target="_blank" rel="noopener">Bank Indonesia — Laporan Bulanan Neraca Pembayaran & Cadangan Devisa</a></li>
+      <li><a href="https://www.reuters.com/markets/commodities/" target="_blank" rel="noopener">Reuters — Berita komoditas global yang memengaruhi ekspor</a></li>
+      <li><a href="https://www.bloomberg.com/markets/commodities" target="_blank" rel="noopener">Bloomberg — Pergerakan harga komoditas & implikasi perdagangan</a></li>
+    </ul>
+    <p class="muted">Gunakan tautan di atas untuk menarik berita real-time; hindari klaim spesifik tanpa verifikasi. </p>
+  </section>
+
+  <section style="margin-top:1rem;">
+    <h3>Analisis Singkat & Implikasi</h3>
+    <ul>
+      <li>Surplus perdagangan cenderung mendukung stabilitas rupiah dan memperlebar cadangan devisa.</li>
+      <li>Kenaikan impor modal (CAPEX) menandakan kemungkinan akselerasi investasi domestik jangka menengah.</li>
+      <li>Volatilitas harga komoditas (batubara, sawit, nikel) berpotensi mempengaruhi pendapatan ekspor secara material.</li>
+      <li>Perlu monitoring: perkembangan permintaan Tiongkok & kebijakan perdagangan mitra utama.</li>
+    </ul>
+  </section>
+
+  <section style="margin-top:1rem;">
+    <h3>Grafik: Tren Neraca Perdagangan (6 Bulan)</h3>
+    <canvas id="trade-chart" width="860" height="260" style="width:100%;max-width:100%;background:#fff;border:1px solid rgba(11,33,64,0.04);border-radius:8px"></canvas>
+    <p class="muted" style="margin-top:.4rem">Grafik menggunakan data simulasi; sambungkan API BPS/BI untuk angka resmi.</p>
+  </section>
+
+  <section style="margin-top:1rem;">
+    <h3>Rekomendasi Singkat untuk Pelaku</h3>
+    <ul>
+      <li>Investor valuta asing: perhatikan berita surplus / defisit dan aliran modal asing — gunakan hedging jika diperlukan.</li>
+      <li>Perusahaan importir: rencanakan pembelian valuta dan proteksi harga input jika terjadi fluktuasi komoditas.</li>
+      <li>Pembuat kebijakan: jaga dukungan likuiditas dan perhatikan kebijakan fiskal yang memengaruhi impor barang modal.</li>
+    </ul>
+  </section>
+
+  <section style="margin-top:1rem;">
+    <h3>Unduh & Referensi</h3>
+    <p class="muted">Unduh dataset resmi: BPS, Bank Indonesia, Kementerian Perdagangan.</p>
+    <p><a class="btn-small" href="https://www.bps.go.id" target="_blank" rel="noopener">BPS</a> <a class="btn-small" href="https://www.bi.go.id" target="_blank" rel="noopener">Bank Indonesia</a> <a class="btn-small" href="https://www.kemendag.go.id" target="_blank" rel="noopener">Kementerian Perdagangan</a></p>
+  </section>
+</main>
+
+<footer class="footer container">© 2025 Finasia Media</footer>
+
+<script>
+  // gambar chart sederhana (simulasi 6 bulan)
+  (function(){
+    const canvas = document.getElementById('trade-chart');
+    if (!canvas || !canvas.getContext) return;
+    const ctx = canvas.getContext('2d');
+    const w = canvas.width, h = canvas.height;
+    // contoh data simulasi (USD miliar)
+    const months = ['Jun','Jul','Aug','Sep','Oct','Nov'];
+    const exports = [18.2,18.8,19.5,19.0,20.1,20.5];
+    const imports = [16.5,17.0,17.8,18.2,18.9,19.3];
+    function draw(){
+      ctx.clearRect(0,0,w,h);
+      // grid
+      ctx.strokeStyle = 'rgba(11,33,64,0.04)';
+      for(let i=0;i<4;i++){ const y = 30 + i*(h-70)/3; ctx.beginPath(); ctx.moveTo(40,y); ctx.lineTo(w-20,y); ctx.stroke(); }
+      // scales
+      const left = 60, right = w-40;
+      const maxVal = Math.max(...exports.concat(imports));
+      // draw lines
+      function plot(data,color){
+        ctx.beginPath();
+        for(let i=0;i<data.length;i++){
+          const x = left + (i/(data.length-1))*(right-left);
+          const y = 30 + (1 - data[i]/maxVal)*(h-80);
+          if(i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+        }
+        ctx.strokeStyle = color; ctx.lineWidth=2.2; ctx.stroke();
+        // dots
+        for(let i=0;i<data.length;i++){
+          const x = left + (i/(data.length-1))*(right-left);
+          const y = 30 + (1 - data[i]/maxVal)*(h-80);
+          ctx.fillStyle = '#fff'; ctx.strokeStyle = color; ctx.lineWidth=1.2;
+          ctx.beginPath(); ctx.arc(x,y,5,0,Math.PI*2); ctx.fill(); ctx.stroke();
+          ctx.fillStyle = '#233b4f'; ctx.font='11px sans-serif'; ctx.fillText(data[i].toFixed(1)+'b', x-18, y-12);
+        }
+      }
+      plot(exports,'#0a7bd6'); plot(imports,'#d35400');
+      // labels
+      ctx.fillStyle = '#233b4f'; ctx.font='12px sans-serif';
+      for(let i=0;i<months.length;i++){
+        const x = left + (i/(months.length-1))*(right-left);
+        ctx.fillText(months[i], x-10, h-10);
+      }
+      // legend
+      ctx.fillStyle = '#0a7bd6'; ctx.fillRect(w-160,18,12,8); ctx.fillStyle='#233b4f'; ctx.fillText('Ekspor', w-140,26);
+      ctx.fillStyle = '#d35400'; ctx.fillRect(w-80,18,12,8); ctx.fillStyle='#233b4f'; ctx.fillText('Impor', w-58,26);
+    }
+    draw();
+  })();
+</script>
+</body>
+</html>

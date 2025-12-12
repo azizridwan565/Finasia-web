@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Finasia — Berita Keuangan & Pasar Modal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- AUTH GATE: tampilkan sebelum user masuk -->
+    <div id="auth-gate" class="auth-gate" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="auth-gate-inner">
+            <h2>Masuk ke Finasia</h2>
+            <form id="gate-form">
+                <input id="gate-username" name="username" type="text" required placeholder="Nama pengguna" />
+                <input id="gate-password" name="password" type="password" required placeholder="Kata sandi" />
+                <div style="margin-top:.75rem;">
+                    <button type="submit" class="btn">Masuk</button>
+                </div>
+                <p id="gate-error" class="muted" style="color:#c00;display:none;margin-top:.5rem;font-size:.95rem;"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <div class="logo">FINASIA</div>
+            <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            <nav id="main-nav" class="nav" aria-label="Main navigation">
+                <a href="#pasar">Pasar</a>
+                <a href="#ekonomi">Ekonomi</a>
+                <a href="#perusahaan">Perusahaan</a>
+                <a href="#teknologi">Teknologi</a>
+                <a href="#komoditas">Komoditas</a>
+            </nav>
+
+            <!-- AUTH BUTTON (baru) -->
+            <div class="auth">
+                <button id="auth-btn" class="btn">Masuk</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- BREAKING NEWS -->
+    <section class="breaking">
+        <div class="container breaking-inner">
+            <span class="tag">Breaking</span>
+            <div class="marquee-wrap">
+                <marquee id="breaking-marquee">IHSG naik 1.2% ditopang sektor perbankan • Rupiah menguat ke 15.200 per USD • Harga minyak dunia naik 0.8%</marquee>
+            </div>
+        </div>
+    </section>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <h1>Berita & Analisis Keuangan Terkini</h1>
+            <p class="lead">Pantau pergerakan pasar modal, ekonomi, dan perusahaan besar di Indonesia & Asia Tenggara.</p>
+        </div>
+    </section>
+
+    <!-- KATEGORI: Pasar, Ekonomi, Perusahaan, Teknologi, Komoditas -->
+    <section id="pasar" class="category container">
+        <h2>Pasar</h2>
+        <div class="category-grid">
+            <article class="cat-card" tabindex="0" role="button" data-slug="ihsg-sektor" data-title="IHSG & Sektor Unggulan" data-content="Update pergerakan IHSG, saham unggulan, dan indikator volume perdagangan hari ini.">
+                <div class="cat-icon">📈</div>
+                <h3>IHSG & Sektor Unggulan</h3>
+                <p>Update pergerakan IHSG, saham unggulan, dan indikator volume perdagangan hari ini.</p>
+            </article>
+            <article class="cat-card" tabindex="0" role="button" data-slug="pasar-obligasi" data-title="Pasar Obligasi" data-content="Imbal hasil obligasi pemerintah dan korporasi serta dampaknya terhadap portofolio.">
+                <div class="cat-icon">🏦</div>
+                <h3>Pasar Obligasi</h3>
+                <p>Imbal hasil obligasi pemerintah dan korporasi serta dampaknya terhadap portofolio.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- ekonomi -->
+    <section id="ekonomi" class="category container">
+        <h2>Ekonomi</h2>
+        <div class="category-grid">
+            <article class="cat-card" tabindex="0" role="button" data-slug="inflasi-moneter" data-title="Data Inflasi & Kebijakan Moneter" data-content="Rangkuman data inflasi terbaru dan implikasinya terhadap suku bunga Bank Indonesia.">
+                <div class="cat-icon">💹</div>
+                <h3>Data Inflasi & Kebijakan Moneter</h3>
+                <p>Rangkuman data inflasi terbaru dan implikasinya terhadap suku bunga Bank Indonesia.</p>
+            </article>
+            <article class="cat-card" tabindex="0" role="button" data-slug="perdagangan-neraca" data-title="Perdagangan & Neraca" data-content="Laporan neraca perdagangan, ekspor-impor, dan sektor yang mendukung pertumbuhan.">
+                <div class="cat-icon">🚢</div>
+                <h3>Perdagangan & Neraca</h3>
+                <p>Laporan neraca perdagangan, ekspor-impor, dan sektor yang mendukung pertumbuhan.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- perusahaan -->
+    <section id="perusahaan" class="category container">
+        <h2>Perusahaan</h2>
+        <div class="category-grid">
+            <article class="cat-card" tabindex="0" role="button" data-slug="laporan-kuartal" data-title="Laporan Keuangan Kuartalan" data-content="Highlight kinerja korporasi besar: pendapatan, laba, dan panduan manajemen.">
+                <div class="cat-icon">📊</div>
+                <h3>Laporan Keuangan Kuartalan</h3>
+                <p>Highlight kinerja korporasi besar: pendapatan, laba, dan panduan manajemen.</p>
+            </article>
+            <article class="cat-card" tabindex="0" role="button" data-slug="pengumuman-korporasi" data-title="Pengumuman Korporasi" data-content="Rights issue, dividen, aksi korporasi, dan informasi untuk investor.">
+                <div class="cat-icon">📢</div>
+                <h3>Pengumuman Korporasi</h3>
+                <p>Rights issue, dividen, aksi korporasi, dan information untuk investor ritel/insitusi.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- teknologi -->
+    <section id="teknologi" class="category container">
+        <h2>Teknologi</h2>
+        <div class="category-grid">
+            <article class="cat-card" tabindex="0" role="button" data-slug="startup-pendanaan" data-title="Startup & Pendanaan" data-content="Berita pendanaan, valuasi, dan perkembangan ekosistem startup regional.">
+                <div class="cat-icon">🚀</div>
+                <h3>Startup & Pendanaan</h3>
+                <p>Berita pendanaan, valuasi, dan perkembangan ekosistem startup regional.</p>
+            </article>
+            <article class="cat-card" tabindex="0" role="button" data-slug="inovasi-fintech" data-title="Inovasi Fintech" data-content="Tren fintech, regulasi, dan adopsi teknologi pembayaran digital di Indonesia.">
+                <div class="cat-icon">💳</div>
+                <h3>Inovasi Fintech</h3>
+                <p>Tren fintech, regulasi, dan adopsi teknologi pembayaran digital di Indonesia.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- komoditas -->
+    <section id="komoditas" class="category container">
+        <h2>Komoditas</h2>
+        <div class="category-grid">
+            <article class="cat-card" tabindex="0" role="button" data-slug="energi-minyak" data-title="Energi & Minyak" data-content="Harga minyak dunia, inventori, dan faktor geopolitik yang mempengaruhi pasokan.">
+                <div class="cat-icon">🛢️</div>
+                <h3>Energi & Minyak</h3>
+                <p>Harga minyak dunia, inventori, dan faktor geopolitik yang mempengaruhi pasokan.</p>
+            </article>
+            <article class="cat-card" tabindex="0" role="button" data-slug="logam-emas" data-title="Logam & Emas" data-content="Pergerakan harga emas dan logam industri serta permintaan dari sektor manufaktur.">
+                <div class="cat-icon">🥇</div>
+                <h3>Logam & Emas</h3>
+                <p>Pergerakan harga emas dan logam industri serta permintaan dari sektor manufaktur.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- BERITA TERKINI (dynamic) -->
+    <section id="berita-terkini" class="latest-news container">
+        <h2>Berita Terkini tentang Market</h2>
+        <div id="berita-list" class="berita-list" aria-live="polite"></div>
+        <div class="center">
+            <button id="load-more" class="btn">Lihat Lebih Banyak</button>
+        </div>
+    </section>
+
+    <!-- DATA PASAR -->
+    <section class="market container">
+        <h2>Data Pasar (Real-time)</h2>
+        <div class="market-row">
+            <div class="market-card">
+                <h4>IHSG</h4>
+                <p id="ihsg">Loading...</p>
+            </div>
+            <div class="market-card">
+                <h4>USD/IDR</h4>
+                <p id="usd">Loading...</p>
+            </div>
+            <div class="market-card">
+                <h4>Harga Emas</h4>
+                <p id="emas">Loading...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL -->
+    <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div id="modal-backdrop" class="modal-backdrop"></div>
+        <div class="modal-content" role="document">
+            <button id="modal-close" class="modal-close" aria-label="Tutup">✕</button>
+            <img id="modal-img" src="" alt="">
+            <h3 id="modal-title"></h3>
+            <p id="modal-date" class="muted"></p>
+            <div id="modal-body" class="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- MODAL LOGIN (baru) -->
+    <div id="auth-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div id="auth-backdrop" class="modal-backdrop"></div>
+        <div class="modal-content" role="document" style="max-width:420px;">
+            <button id="auth-close" class="modal-close" aria-label="Tutup">✕</button>
+            <div class="modal-body" style="padding:1.25rem;">
+                <h3 style="margin-top:0;">Masuk ke Finasia</h3>
+                <form id="auth-form">
+                    <label for="username">Nama pengguna</label>
+                    <input id="username" name="username" type="text" required placeholder="Masukkan nama pengguna" style="width:100%;padding:.5rem;margin:.35rem 0;border:1px solid #ddd;border-radius:6px;">
+                    <label for="password">Kata sandi</label>
+                    <input id="password" name="password" type="password" required placeholder="Kata sandi" style="width:100%;padding:.5rem;margin:.35rem 0;border:1px solid #ddd;border-radius:6px;">
+                    <div style="text-align:right;margin-top:.75rem;">
+                        <button type="submit" class="btn">Masuk</button>
+                    </div>
+                    <p id="auth-error" class="muted" style="color:#c00;display:none;margin-top:.5rem;font-size:.9rem;"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- TIM KAMI -->
+    <section class="team-section container" style="padding:3rem 0;margin-bottom:2rem;border-top:1px solid rgba(11,33,64,0.08);">
+      <h2 style="text-align:center;margin-bottom:2rem;color:#063a83">Team Pembuat WEB</h2>
+      
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="nazky.jpg" alt="Nama Anggota 1">
+          </div>
+          <h4 style="text-align:center;margin-top:.8rem;color:#0b2140">Nabil Zaky Pratama</h4>
+          <p style="text-align:center;color:#6e7a85;font-size:.9rem">UI/UX Designer & Visual Concept
+– Desain layout, pemilihan warna, struktur tampilan, dan gaya visual website.</p>
+        </div>
+
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="ramzy.jpg" alt="Nama Anggota 2">
+          </div>
+          <h4 style="text-align:center;margin-top:.8rem;color:#0b2140">Ramzi Sajid</h4>
+          <p style="text-align:center;color:#6e7a85;font-size:.9rem">Frontend Developer – Struktur Halaman
+– Penyusunan halaman HTML, navbar, kategori, dan pengaturan layout utama.</p>
+        </div>
+
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="imam.jpg" alt="Nama Anggota 3">
+          </div>
+          <h4 style="text-align:center;margin-top:.8rem;color:#0b2140">Imam Musthofa</h4>
+          <p style="text-align:center;color:#6e7a85;font-size:.9rem">Frontend Developer – Interaksi & JavaScript
+– Handling login/auth gate, modal artikel, fungsi navigasi, dan script interaktif.</p>
+        </div>
+
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="syam.jpg" alt="Nama Anggota 4">
+          </div>
+          <h4 style="text-align:center;margin-top:.8rem;color:#0b2140">Syamyida Al Islam
+          </h4>
+          <p style="text-align:center;color:#6e7a85;font-size:.9rem">Content Research & Data Analyst
+– Penyusunan konten berita, riset data pasar (IHSG, emas, USD/IDR), dan teks kategori.</p>
+        </div>
+
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="azwan.jpg" alt="Nama Anggota 5">
+          </div>
+          <h4 style="text-align:center;margin-top:.8rem;color:#0b2140">Muhammad Aziz Ridwan</h4>
+          <p style="text-align:center;color:#6e7a85;font-size:.9rem">Project Lead / Full-Stack Coordinator
+– Integrasi semua halaman, perapihan struktur folder, koneksi script, serta penentu alur fitur utama.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer container">
+        © 2025 Finasia Media — Berita Keuangan & Ekonomi
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

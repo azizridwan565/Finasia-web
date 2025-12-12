@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Logam & Emas — Finasia</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="container navbar-inner">
+    <div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none">FINASIA</a></div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="../index.html#komoditas">Komoditas</a>
+      <a href="../index.html#pasar">Pasar</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container" style="padding-top:2rem;padding-bottom:4rem">
+  <div class="breadcrumb"><a href="../index.html">Beranda</a> › <span>Komoditas</span> › <strong>Logam & Emas</strong></div>
+
+  <section class="page-hero" style="margin-bottom:1rem;">
+    <h1>Logam & Emas</h1>
+    <p class="lead">Update harian harga emas, berita pasokan & permintaan, serta implikasi untuk investor dan industri.</p>
+  </section>
+
+  <section class="metrics-grid" aria-label="Metrik Emas" style="margin-bottom:1rem;">
+    <div class="metric-card">
+      <div class="metric-title">Emas Spot (USD/oz)</div>
+      <div class="metric-value" id="gold-price">1,980.50</div>
+      <div class="metric-delta" id="gold-delta">▲ +7.20 (0.37%)</div>
+    </div>
+
+    <div class="metric-card">
+      <div class="metric-title">Pergerakan Mingguan</div>
+      <div class="metric-value" id="gold-week">+1.8%</div>
+      <div class="metric-note muted">Reaksi terhadap data inflasi & suku bunga</div>
+    </div>
+
+    <div class="metric-card">
+      <div class="metric-title">Permintaan Fisik (Asia)</div>
+      <div class="metric-value">Meningkat</div>
+      <div class="metric-note muted">Musim pernikahan & festival meningkatkan offtake</div>
+    </div>
+
+    <div class="metric-card">
+      <div class="metric-title">Produksi & Pasokan</div>
+      <div class="metric-value">Stabil / Risiko terganggu</div>
+      <div class="metric-note muted">Gangguan di tambang utama & biaya energi</div>
+    </div>
+  </section>
+
+  <section style="margin-bottom:1rem;">
+    <h3>Berita Terbaru</h3>
+    <ul>
+      <li><strong>Harga Emas Menguat Setelah Data Inflasi AS</strong> — Emas spot naik setelah inflasi inti AS lebih rendah dari perkiraan, menurunkan ekspektasi kenaikan suku bunga lanjutan. (Sumber: Reuters)</li>
+      <li><strong>Permintaan Fisik di India & Tiongkok Naik</strong> — Musim perayaan dan pemulihan ekonomi mendorong pembelian perhiasan dan investasi fisik, mendukung harga.</li>
+      <li><strong>Gangguan Produksi di Tambang Afrika</strong> — Protes lokal dan kenaikan biaya energi mengurangi output beberapa tambang, mempersempit pasokan jangka pendek.</li>
+      <li><strong>Bank Sentral Mempertahankan Cadangan Emas</strong> — Beberapa bank sentral regional menambah kepemilikan emas sebagai lindung nilai valuta dan inflasi.</li>
+    </ul>
+  </section>
+
+  <section style="margin-bottom:1rem;">
+    <h3>Analisis Singkat</h3>
+    <p>Emas tetap mendapat dukungan dari kombinasi faktor: (1) ekspektasi suku bunga riil yang stabil/menurun setelah data inflasi, (2) permintaan perhiasan dan investasi dari Asia, dan (3) risiko pasokan akibat gangguan tambang. Di sisi lain, penguatan dolar atau kenaikan imbal hasil riil akan menekan harga emas. Untuk investor, emas memberikan diversifikasi portofolio dan lindung nilai terhadap inflasi serta ketidakpastian geopolitik.</p>
+  </section>
+
+  <section style="margin-bottom:1rem;">
+    <h3>Implikasi untuk Investor & Industri</h3>
+    <ul>
+      <li><strong>Investor jangka pendek:</strong> perhatikan rilis data makro (CPI, PCE, data pekerjaan AS) dan statement bank sentral; pergerakan volatil intraday dapat terjadi.</li>
+      <li><strong>Investor jangka menengah:</strong> emas fisik dan ETF dapat dipertimbangkan sebagai hedge; pantau spread cost‑to‑hold (storage, insurance).</li>
+      <li><strong>Produsen & Pedagang:</strong> lindungi margin dengan strategi hedging untuk exponensial biaya energi dan fluktuasi harga kontrak forward.</li>
+    </ul>
+  </section>
+
+  <section style="margin-bottom:1rem;">
+    <h3>Grafik & Data Tambahan</h3>
+    <p class="muted">Grafik historis, posisi spekulator, dan inventori ETF tersedia pada laporan harian kami.</p>
+    <p><a class="btn" href="../reports/gold-daily.pdf">Unduh Laporan Harian Emas (PDF)</a></p>
+  </section>
+
+  <section class="related-articles">
+    <h3>Sumber & Bacaan Lanjutan</h3>
+    <ul>
+      <li><a href="https://www.reuters.com" target="_blank" rel="noopener">Reuters - Precious Metals</a></li>
+      <li><a href="https://www.bloomberg.com" target="_blank" rel="noopener">Bloomberg - Gold Market</a></li>
+      <li><a href="https://www.worldgoldcouncil.org" target="_blank" rel="noopener">World Gold Council</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer container">© 2025 Finasia Media</footer>
+
+<script>
+  // simulasi ringan: update warna delta berdasar arah
+  (function(){
+    const deltaEl = document.getElementById('gold-delta');
+    if (!deltaEl) return;
+    const txt = deltaEl.textContent || '';
+    if (txt.includes('▲')) deltaEl.style.color = '#0a8f3d';
+    else if (txt.includes('▼')) deltaEl.style.color = '#d0322f';
+  })();
+</script>
+</body>
+</html>
